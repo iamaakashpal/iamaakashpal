@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Aakash Shyam Pal, AI Engineer: a live agent graph">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070d18"/><stop offset="1" stop-color="#10263d"/></linearGradient>
+<linearGradient id="nm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#8fe9ff"/><stop offset="1" stop-color="#c4b5fd"/>
+<animate attributeName="x1" values="-0.5;0" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="0.5;1" dur="5s" repeatCount="indefinite"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1d3a57" stroke-width="0.6" stroke-opacity="0.55"/></pattern>
+<radialGradient id="pk"><stop offset="0" stop-color="#fff"/><stop offset="0.4" stop-color="#7df9ff"/><stop offset="1" stop-color="#7df9ff" stop-opacity="0"/></radialGradient>
+<clipPath id="rc"><rect width="1200" height="360" rx="20"/></clipPath>
+<path id="pr" d="M185 232 H340 C 480 232, 450 190, 600 190 C 760 190, 740 232, 860 232 H 1090"/><path id="pm" d="M185 232 H340 C 480 232, 450 274, 600 274 C 760 274, 740 232, 860 232 H 1090"/>
+</defs>
+<g clip-path="url(#rc)">
+<rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grid)"/>
+<text x="600" y="66" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="52" font-weight="800" fill="url(#nm)" letter-spacing="1">AAKASH SHYAM PAL</text>
+<text x="600" y="102" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" fill="#9fc4d9" letter-spacing="3">AI ENGINEER  ·  GENERATIVE AI &amp; AGENTIC SYSTEMS</text>
+<g fill="none" stroke="#2b5a7d" stroke-width="2" stroke-dasharray="5 6">
+<path d="M185 232 H340 C 480 232, 450 190, 600 190 C 760 190, 740 232, 860 232 H 1090"/><path d="M185 232 H340 C 480 232, 450 274, 600 274 C 760 274, 740 232, 860 232 H 1090"/><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.2s" repeatCount="indefinite"/></g>
+<g>
+<rect x="35.0" y="204.0" width="150" height="56" rx="12" fill="#0b1626" stroke="#7df9ff" stroke-width="1.6">
+<animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="0s" repeatCount="indefinite"/></rect>
+<rect x="35.0" y="204.0" width="150" height="56" rx="12" fill="#7df9ff" fill-opacity="0">
+<animate attributeName="fill-opacity" values="0;0.22;0" dur="6s" begin="0s" repeatCount="indefinite"/></rect>
+<text x="110" y="229" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8f6ff">USER</text>
+<text x="110" y="247" text-anchor="middle" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#7df9ff">query + JWT</text></g>
+<g>
+<rect x="265.0" y="204.0" width="150" height="56" rx="12" fill="#0b1626" stroke="#a78bfa" stroke-width="1.6">
+<animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="1s" repeatCount="indefinite"/></rect>
+<rect x="265.0" y="204.0" width="150" height="56" rx="12" fill="#a78bfa" fill-opacity="0">
+<animate attributeName="fill-opacity" values="0;0.22;0" dur="6s" begin="1s" repeatCount="indefinite"/></rect>
+<text x="340" y="229" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8f6ff">LLM ROUTER</text>
+<text x="340" y="247" text-anchor="middle" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#a78bfa">21 routes</text></g>
+<g>
+<rect x="515.0" y="162.0" width="170" height="56" rx="12" fill="#0b1626" stroke="#34d399" stroke-width="1.6">
+<animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="2.2s" repeatCount="indefinite"/></rect>
+<rect x="515.0" y="162.0" width="170" height="56" rx="12" fill="#34d399" fill-opacity="0">
+<animate attributeName="fill-opacity" values="0;0.22;0" dur="6s" begin="2.2s" repeatCount="indefinite"/></rect>
+<text x="600" y="187" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8f6ff">RAG AGENT</text>
+<text x="600" y="205" text-anchor="middle" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#34d399">Qdrant dense + BM42</text></g>
+<g>
+<rect x="515.0" y="246.0" width="170" height="56" rx="12" fill="#0b1626" stroke="#fbbf24" stroke-width="1.6">
+<animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="2.2s" repeatCount="indefinite"/></rect>
+<rect x="515.0" y="246.0" width="170" height="56" rx="12" fill="#fbbf24" fill-opacity="0">
+<animate attributeName="fill-opacity" values="0;0.22;0" dur="6s" begin="2.2s" repeatCount="indefinite"/></rect>
+<text x="600" y="271" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8f6ff">MCP TOOLS</text>
+<text x="600" y="289" text-anchor="middle" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#fbbf24">permission checked</text></g>
+<g>
+<rect x="785.0" y="204.0" width="150" height="56" rx="12" fill="#0b1626" stroke="#fb7185" stroke-width="1.6">
+<animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="3.6s" repeatCount="indefinite"/></rect>
+<rect x="785.0" y="204.0" width="150" height="56" rx="12" fill="#fb7185" fill-opacity="0">
+<animate attributeName="fill-opacity" values="0;0.22;0" dur="6s" begin="3.6s" repeatCount="indefinite"/></rect>
+<text x="860" y="229" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8f6ff">GUARDRAILS</text>
+<text x="860" y="247" text-anchor="middle" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#fb7185">validate output</text></g>
+<g>
+<rect x="1015.0" y="204.0" width="150" height="56" rx="12" fill="#0b1626" stroke="#7df9ff" stroke-width="1.6">
+<animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="4.8s" repeatCount="indefinite"/></rect>
+<rect x="1015.0" y="204.0" width="150" height="56" rx="12" fill="#7df9ff" fill-opacity="0">
+<animate attributeName="fill-opacity" values="0;0.22;0" dur="6s" begin="4.8s" repeatCount="indefinite"/></rect>
+<text x="1090" y="229" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8f6ff">ANSWER</text>
+<text x="1090" y="247" text-anchor="middle" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="11" fill="#7df9ff">95%+ accurate</text></g>
+<g font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="12" fill="#7f9db0" text-anchor="middle">
+<text x="600" y="150">PostgreSQL + Redis  ·  LangGraph checkpoints</text>
+<text x="600" y="326">traced end to end with Langfuse + LangSmith</text></g>
+<circle r="9" fill="url(#pk)"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#pr"/></animateMotion></circle>
+<circle r="9" fill="url(#pk)"><animateMotion dur="6s" begin="3s" repeatCount="indefinite"><mpath href="#pm"/></animateMotion></circle>
+</g>
+<rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#2b5a7d"/>
+</svg>
